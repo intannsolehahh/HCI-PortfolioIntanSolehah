@@ -1,0 +1,635 @@
+
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+    <title>Achievements</title>
+
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="css/bootstrap.css">
+    <link rel="stylesheet" href="vendors/linericon/style.css">
+    <link rel="stylesheet" href="css/font-awesome.min.css">
+    <link rel="stylesheet" href="vendors/owl-carousel/owl.carousel.min.css">
+    <link rel="stylesheet" href="css/magnific-popup.css">
+    <link rel="stylesheet" href="vendors/nice-select/css/nice-select.css">
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <style>
+
+        :root {
+            --navy: #193250;
+            --blue: #294b70;
+            --light-blue: #edf3f8;
+            --text: #34445a;
+            --muted: #777777;
+        }
+
+        body {
+            background: #ffffff;
+        }
+
+        /* NAVIGATION */
+        .header_area {
+            background: #ffffff;
+            box-shadow: 0 3px 15px rgba(20, 43, 74, 0.06);
+        }
+
+        .navbar-brand {
+            color: var(--navy) !important;
+            font-weight: 700;
+        }
+
+        .menu_nav .nav-link {
+            color: var(--navy) !important;
+            font-weight: 600;
+        }
+
+        .menu_nav .nav-link:hover,
+        .menu_nav .active .nav-link {
+            color: #527ba3 !important;
+        }
+
+
+        /* NAVY BLUE BANNER */
+
+        .banner_inner {
+            min-height: 300px;
+            padding: 60px 0;
+            background: transparent !important;
+        }
+
+        .banner_content h2 {
+            color: #ffffff !important;
+            font-size: 40px;
+            font-weight: 800;
+            letter-spacing: 2px;
+        }
+
+        .banner_content .page_link a {
+            color: #ffffff !important;
+            text-decoration: none;
+        }
+
+        .banner_content .page_link a:hover {
+            color: #c5d8eb !important;
+        }
+
+
+        /* ACHIEVEMENT SECTION */
+        .my-achievements-area {
+            padding: 100px 0;
+            background: #ffffff;
+        }
+
+        .achievement-heading {
+            margin-bottom: 50px;
+        }
+
+        .achievement-heading small {
+            color: var(--blue);
+            font-size: 13px;
+            font-weight: 700;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        .achievement-heading h2 {
+            color: var(--navy);
+            font-size: 36px;
+            font-weight: 700;
+            margin-top: 12px;
+        }
+
+        .achievement-heading p {
+            color: var(--muted);
+            font-size: 15px;
+            line-height: 1.8;
+            max-width: 750px;
+            margin: 15px auto 0;
+        }
+
+
+        /* ACHIEVEMENT CARDS */
+        .achievement-card {
+            background: #ffffff;
+            border: 1px solid #e5ebf1;
+            border-radius: 10px;
+            overflow: hidden;
+            height: calc(100% - 30px);
+            margin-bottom: 30px;
+            box-shadow: 0 5px 20px rgba(20, 43, 74, 0.05);
+            transition: all 0.3s ease;
+        }
+
+        .achievement-card:hover {
+            transform: translateY(-7px);
+            box-shadow: 0 12px 25px rgba(20, 43, 74, 0.12);
+        }
+
+        /* CARD ICON AREA */
+        .achievement-image {
+            height: 190px;
+            background: linear-gradient(
+                135deg,
+                #193250,
+                #294b70
+            );
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+        }
+
+        .achievement-image i {
+            color: #ffffff;
+            font-size: 65px;
+            opacity: 0.95;
+        }
+
+        /* CATEGORY LABEL */
+        .achievement-category {
+            position: absolute;
+            top: 15px;
+            left: 15px;
+            background: #ffffff;
+            color: var(--navy);
+            padding: 7px 13px;
+            border-radius: 20px;
+            font-size: 11px;
+            font-weight: 700;
+            text-transform: uppercase;
+        }
+
+        /* CARD INFORMATION */
+        .achievement-info {
+            padding: 25px;
+        }
+
+        .achievement-info h3 {
+            color: var(--navy);
+            font-size: 21px;
+            font-weight: 700;
+            margin-bottom: 10px;
+        }
+
+        .achievement-type {
+            color: #527ba3;
+            font-size: 13px;
+            font-weight: 600;
+            margin-bottom: 15px;
+        }
+
+        .achievement-description {
+            color: #777777;
+            font-size: 14px;
+            line-height: 1.8;
+            margin-bottom: 0;
+        }
+
+
+        /* ACHIEVEMENT HIGHLIGHT */
+        .achievement-highlight {
+            background: var(--light-blue);
+            padding: 65px 0;
+        }
+
+        .highlight-box {
+            text-align: center;
+            padding: 25px;
+        }
+
+        .highlight-box h3 {
+            color: var(--navy);
+            font-size: 35px;
+            font-weight: 800;
+        }
+
+        .highlight-box p {
+            color: var(--muted);
+            font-size: 14px;
+            margin-top: 8px;
+        }
+
+
+
+
+
+        /* RESPONSIVE */
+        @media (max-width: 768px) {
+
+            .my-achievements-area {
+                padding: 60px 0;
+            }
+
+            .banner_content h2 {
+                font-size: 29px;
+            }
+
+            .achievement-heading h2 {
+                font-size: 28px;
+            }
+
+            .achievement-image {
+                height: 160px;
+            }
+
+            .achievement-info h3 {
+                font-size: 19px;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+
+    <!-- HEADER -->
+    <header class="header_area">
+		<div class="main_menu">
+			<nav class="navbar navbar-expand-lg navbar-light">
+				<div class="container">
+					<!-- Brand and toggle get grouped for better mobile display -->
+					<a class="navbar-brand logo_h" href="index.html">My Portfolio</a> <!--logo-->
+					<button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent"
+					 aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+						<span class="icon-bar"></span>
+						<span class="icon-bar"></span>
+						<span class="icon-bar"></span>
+					</button>
+
+					<!-- Collect the nav links, forms, and other content for toggling -->
+					<div class="collapse navbar-collapse offset" id="navbarSupportedContent">
+						<ul class="nav navbar-nav menu_nav justify-content-end">
+							<li class="nav-item active"><a class="nav-link" href="index.html">Homepage</a></li>
+							<li class="nav-item"><a class="nav-link" href="academic.html">Academic History</a></li>
+							<li class="nav-item"><a class="nav-link" href="project.html">Project</a></li>
+							<li class="nav-item"><a class="nav-link" href="workExperience.html">Work Experience</a></li>
+							<li class="nav-item"><a class="nav-link" href="achivement.html">Achievement</a></li>
+							<li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+						</ul>
+					</div>
+				</div>
+			</nav>
+		</div>
+	</header>
+
+
+
+    <!-- PAGE BANNER -->
+    <<section class="banner_area">
+        <div class="banner_inner d-flex align-items-center">
+            <div class="container">
+                <div class="banner_content text-center">
+
+                    <h2>My Achievement</h2>
+
+                    <div class="page_link">
+                        <a href="index.html">Home</a>
+                        <a href="smktr.html">Achievement</a>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- ACHIEVEMENTS SECTION -->
+    <section class="my-achievements-area">
+
+        <div class="container">
+
+
+            <!-- HEADING -->
+            <div class="achievement-heading text-center">
+
+                <small>Milestones & Recognition</small>
+
+                <h2>My Achievements</h2>
+
+                <p>
+                    A collection of achievements and meaningful experiences
+                    throughout my academic journey and working experience.
+                    Each milestone represents an opportunity to learn,
+                    improve my skills and develop myself personally
+                    and professionally.
+                </p>
+
+            </div>
+
+
+
+            <!-- ACHIEVEMENT CARDS -->
+            <div class="row">
+
+
+                <!-- 1. BEST CONTENT AWARD -->
+                <div class="col-lg-6 col-md-6">
+
+                    <div class="achievement-card">
+
+                        <div class="achievement-image">
+
+                            <span class="achievement-category">
+                                Award
+                            </span>
+
+                            <i class="fa fa-trophy"></i>
+
+                        </div>
+
+
+                        <div class="achievement-info">
+
+                            <h3>Best Content Award</h3>
+
+                            <p class="achievement-type">
+                                Pakdin Kopi · Part-Time Experience
+                            </p>
+
+                            <p class="achievement-description">
+                                Received the Best Content Award during my
+                                part-time experience at Pakdin Kopi.
+                                This recognition was related to my involvement
+                                in creating promotional content while also
+                                handling coffee sales and customer service.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- 2. DIPLOMA CGPA -->
+                <div class="col-lg-6 col-md-6">
+
+                    <div class="achievement-card">
+
+                        <div class="achievement-image">
+
+                            <span class="achievement-category">
+                                Academic
+                            </span>
+
+                            <i class="fa fa-graduation-cap"></i>
+
+                        </div>
+
+
+                        <div class="achievement-info">
+
+                            <h3>Diploma Academic Achievement</h3>
+
+                            <p class="achievement-type">
+                                POLIMAS · Diploma in Information Technology
+                            </p>
+
+                            <p class="achievement-description">
+                                Successfully completed my Diploma in
+                                Information Technology (Digital Technology)
+                                at POLIMAS with a final CGPA of 3.71.
+                                This achievement reflects my effort and
+                                commitment throughout my diploma studies.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- 3. ICT PREFECT -->
+                <div class="col-lg-6 col-md-6">
+
+                    <div class="achievement-card">
+
+                        <div class="achievement-image">
+
+                            <span class="achievement-category">
+                                Leadership
+                            </span>
+
+                            <i class="fa fa-laptop"></i>
+
+                        </div>
+
+
+                        <div class="achievement-info">
+
+                            <h3>ICT Prefect</h3>
+
+                            <p class="achievement-type">
+                                SMK Tanjong Rambutan
+                            </p>
+
+                            <p class="achievement-description">
+                                Served as an ICT prefect during my secondary
+                                school years. This experience helped me become
+                                more familiar with computers and technology,
+                                while developing my sense of responsibility
+                                and confidence.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- 4. SPM RESULT -->
+                <div class="col-lg-6 col-md-6">
+
+                    <div class="achievement-card">
+
+                        <div class="achievement-image">
+
+                            <span class="achievement-category">
+                                Academic
+                            </span>
+
+                            <i class="fa fa-certificate"></i>
+
+                        </div>
+
+
+                        <div class="achievement-info">
+
+                            <h3>SPM Academic Result</h3>
+
+                            <p class="achievement-type">
+                                SMK Tanjong Rambutan · Secondary Education
+                            </p>
+
+                            <p class="achievement-description">
+                                Completed my Sijil Pelajaran Malaysia (SPM)
+                                with a result of 2A, 4B and 3C.
+                                This was an important milestone in my
+                                educational journey before continuing
+                                my studies in Information Technology.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- HIGHLIGHT SECTION -->
+    <section class="achievement-highlight">
+
+        <div class="container">
+
+            <div class="row justify-content-center">
+
+                <div class="col-lg-4 col-md-4">
+
+                    <div class="highlight-box">
+
+                        <h3>3.71</h3>
+
+                        <p>Diploma Final CGPA</p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="col-lg-4 col-md-4">
+
+                    <div class="highlight-box">
+
+                        <h3>2A 4B 3C</h3>
+
+                        <p>SPM Result</p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="col-lg-4 col-md-4">
+
+                    <div class="highlight-box">
+
+                        <h3>1</h3>
+
+                        <p>Best Content Award</p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- FOOTER -->
+    <footer class="footer_area">
+
+        <div class="container">
+
+            <div class="row justify-content-center">
+
+                <div class="col-lg-12">
+
+                    <div class="footer_top flex-column">
+
+                        <div class="footer_logo">
+
+                            <h4>Follow Me</h4>
+
+                        </div>
+
+                        <div class="footer_social">
+
+                            <a href="https://www.facebook.com/share/19v5b1sgW4/?mibextid=wwXIfr"><i class="fa fa-facebook"></i></a>
+                            <a href="www.linkedin.com/in/intan-solehah-799585321"
+                                target="_blank"
+                                aria-label="LinkedIn">
+                                <i class="fa fa-linkedin"></i>
+                            </a>
+
+                            <a href="https://www.instagram.com/intannsolehahh?cnvx=MWpueHh1dXFwbWc3MQ%3D%3D&utm_source=qr"
+                                target="_blank"
+                                aria-label="Instagram">
+                                <i class="fa fa-instagram"></i>
+                            </a>
+
+                            <a href="https://github.com/"
+                                target="_blank"
+                                aria-label="GitHub">
+                                <i class="fa fa-github"></i>
+                            </a>
+
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+
+            <div class="row footer_bottom justify-content-center">
+
+                <p class="col-lg-8 col-sm-12 footer-text text-center">
+
+                    Copyright &copy;
+                    <script>
+                        document.write(new Date().getFullYear());
+                    </script>
+
+                    All rights reserved | Intan Nur Solehah
+
+                </p>
+
+            </div>
+        </div>
+    </footer>
+
+
+
+    <!-- JAVASCRIPT -->
+    <script src="js/jquery-3.2.1.min.js"></script>
+    <script src="js/popper.js"></script>
+    <script src="js/bootstrap.min.js"></script>
+    <script src="js/stellar.js"></script>
+    <script src="vendors/lightbox/simpleLightbox.min.js"></script>
+    <script src="vendors/nice-select/js/jquery.nice-select.min.js"></script>
+    <script src="vendors/isotope/imagesloaded.pkgd.min.js"></script>
+    <script src="vendors/isotope/isotope-min.js"></script>
+    <script src="vendors/owl-carousel/owl.carousel.min.js"></script>
+    <script src="js/jquery.ajaxchimp.min.js"></script>
+    <script src="js/mail-script.js"></script>
+    <script src="js/theme.js"></script>
+
+</body>
+
+</html>
